@@ -169,3 +169,7 @@ docs/                     架構、providers、安全、疑難排解、fork 維�
 ## 授權
 
 核心原始碼採 Apache-2.0。外部工具、provider SDK、模型權重、字型與使用者素材保留各自授權。本 repo 不重新授權、也不打包它們；見 [NOTICE](NOTICE)、[fork 聲明](NOTICE.md)、[依賴清冊](docs/dependency-inventory.md) 與 [來源帳本](PROVENANCE_LEDGER.md)。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
