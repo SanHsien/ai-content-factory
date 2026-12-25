@@ -14,7 +14,7 @@
 ## 中期：等條件成立再做
 | 項目 | 觸發條件 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
-| 升 openai pin（現值見 `pyproject.toml` 的 `openai-image`）並更新 deferral | 維護者有金鑰環境可手動跑 `tests/test_real_provider.py` live 模式；或日期到 2026-12-03（`revisit`），或 `Dependency freshness`（每月 1 日）因 PyPI 又超過 `deferredLatest` 轉紅 | live 測試通過後才改 pin；`OpenAI(api_key, max_retries)` 與 `images.edit(...)` 簽章仍相符；`.github/dependency-deferrals.json` 的 openai 條目刪除或更新 `deferredLatest`／`reviewed`／`revisit`；`Dependency freshness` 綠 | 維護者 | `.github/dependency-deferrals.json`；`src/ai_content_factory/providers/openai_image.py`；接續開發報告（2026-10-25） |
+| 升 openai pin（現值見 `pyproject.toml` 的 `openai-image`）並更新 deferral | 維護者有金鑰環境可手動跑 `tests/test_real_provider.py` live 模式；或日期到 2027-01-26（`revisit`），或 `Dependency freshness`（每月 1 日）因 PyPI 又超過 `deferredLatest` 轉紅 | live 測試通過後才改 pin；`OpenAI(api_key, max_retries)` 與 `images.edit(...)` 簽章仍相符；`.github/dependency-deferrals.json` 的 openai 條目刪除或更新 `deferredLatest`／`reviewed`／`revisit`；`Dependency freshness` 綠 | 維護者 | `.github/dependency-deferrals.json`；`src/ai_content_factory/providers/openai_image.py`；接續開發報告（2026-10-25） |
 | 上游新提交審查 | `Upstream check`（每週一 03:00 UTC）轉 failure，或 `git fetch upstream main` 後 `python tools/check_upstream_updates.py --strict` 非零；failure 代表有未審項目，不是工具壞 | 依 `docs/UPSTREAM.md` 審查清冊逐項判決寫進 `docs/DECISIONS.md`；`pwsh -NoProfile -File tools\dev_check.ps1` 綠；baseline 推進到完整 SHA | Claude Sonnet | `docs/UPSTREAM.md`；`.github/workflows/upstream-check.yml:11` |
 
 ## 刻意不做
