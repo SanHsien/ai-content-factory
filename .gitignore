@@ -40,3 +40,4 @@ upstream-review-report.md
 .idea/
 .DS_Store
 Thumbs.db
+dependency-freshness-report.md
